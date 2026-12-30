@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chit Chat Café | Kingston, Ontario</title>
+<meta name="description" content="Discover Chit Chat Café in downtown Kingston, Ontario. Stop by for coffee, food and a friendly atmosphere.">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #183e32;
+  --cream: #f8f5ed;
+  --sage: #dce5d8;
+  --orange: #c87950;
+  --ink: #26332c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+header {
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--cream);
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--green);
+}
+nav { display: flex; gap: 25px; align-items: center; }
+nav a { text-decoration: none; color: var(--ink); font-size: 14px; }
+nav a:hover { color: var(--orange); }
+.call {
+  background: var(--green);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+.hero {
+  min-height: 570px;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(15,35,27,.82), rgba(15,35,27,.12)),
+    url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color: white;
+}
+.hero-content { max-width: 600px; }
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: #e7c4a6;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 76px);
+  line-height: 1.05;
+  margin: 20px 0;
+}
+.hero p { font-size: 18px; line-height: 1.7; max-width: 470px; }
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 25px;
+  border-radius: 30px;
+  background: var(--orange);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+section { padding: 85px 8%; }
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: var(--green);
+  margin: 0 0 18px;
+}
+.intro { max-width: 650px; line-height: 1.8; color: #59635c; }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+.about-photo {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.feature {
+  background: var(--sage);
+  text-align: center;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+  margin-top: 40px;
+}
+.feature-card {
+  background: var(--cream);
+  padding: 30px 22px;
+  border-radius: 8px;
+}
+.feature-card .emoji { font-size: 32px; }
+.feature-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+}
+.visit {
+  background: var(--green);
+  color: white;
+  text-align: center;
+}
+.visit .section-title { color: white; }
+.visit p { line-height: 1.9; }
+.visit a { color: #f1c6a8; }
+footer {
+  background: #102a22;
+  color: #d8e0d8;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+@media(max-width:700px) {
+  header { flex-wrap: wrap; gap: 15px; }
+  nav { width: 100%; justify-content: space-between; gap: 10px; }
+  nav a { font-size: 12px; }
+  .about-grid, .features { grid-template-columns: 1fr; }
+  section { padding: 60px 7%; }
+  .hero { min-height: 520px; }
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">Chit Chat Café</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#visit">Visit</a>
+    <a class="call" href="tel:+16137778565">Call us</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">A neighbourhood café in Kingston</div>
+      <h1>Come for coffee.<br>Stay for the chat.</h1>
+      <p>A welcoming place to enjoy a drink, grab a bite and slow down for a little while.</p>
+      <a class="button" href="#visit">Come say hello</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-grid">
+      <div>
+        <div class="eyebrow">A little about us</div>
+        <h2 class="section-title">Good coffee. Good company.</h2>
+        <p class="intro">
+          Welcome to Chit Chat Café, located in downtown Kingston.
+          Whether you're meeting a friend, taking a break or discovering
+          somewhere new, we hope you'll feel right at home.
+        </p>
+        <a class="button" href="#visit">Find us in Kingston</a>
+      </div>
+      <img class="about-photo"
+        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85"
+        alt="Cosy café interior">
+    </div>
+  </section>
+
+  <section class="feature" id="experience">
+    <div class="eyebrow">The café experience</div>
+    <h2 class="section-title">A place to enjoy the moment.</h2>
+    <p class="intro" style="margin:auto">
+      More than just a quick coffee stop — enjoy a relaxed atmosphere
+      and a chance to connect.
+    </p>
+    <div class="features">
+      <div class="feature-card">
+        <div class="emoji">☕</div>
+        <h3>Coffee & Drinks</h3>
+        <p>Take a break with your favourite café drink.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">🥪</div>
+        <h3>Something to Eat</h3>
+        <p>Discover café food and something tasty to enjoy.</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">💬</div>
+        <h3>Good Conversations</h3>
+        <p>Meet friends and enjoy a welcoming atmosphere.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="eyebrow">We'd love to see you</div>
+    <h2 class="section-title">Come say hello.</h2>
+    <p>
+      172 Ontario Street<br>
+      Kingston, Ontario, Canada
+    </p>
+    <p>Phone: <a href="tel:+16137778565">613-777-8565</a></p>
+    <a class="button"
+      href="https://www.google.com/maps/search/?api=1&query=172+Ontario+Street+Kingston+Ontario"
+      target="_blank" rel="noopener">
+      Get directions
+    </a>
+    <p>
+      <a href="https://www.facebook.com/profile.php?id=100063534940759"
+      target="_blank" rel="noopener">Visit us on Facebook</a>
+    </p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Chit Chat Café — Website concept created as a demo.
+</footer>
+</body>
+</html>
